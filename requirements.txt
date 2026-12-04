@@ -1,0 +1,25 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+pydantic
+pydantic-settings
+python-dotenv
+google-genai
+langgraph
+langchain-core
+sentence-transformers
+chromadb
+pypdf
+markdown
+tiktoken
+sqlalchemy
+plotly
+pytest
+httpx
+tqdm
+jupyter
+ipykernel
+# opentelemetry 1.46 breaks FastAPI telemetry (get_logger signature change)
+opentelemetry-api<1.46
+opentelemetry-sdk<1.46

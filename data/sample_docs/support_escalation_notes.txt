@@ -1,0 +1,5 @@
+Customer support escalations must be tagged with severity, affected product area, and customer impact.
+
+Severity 1 incidents require an initial response within 30 minutes and an executive summary within one business day.
+
+Open risks should be reviewed weekly by support operations and product leadership.

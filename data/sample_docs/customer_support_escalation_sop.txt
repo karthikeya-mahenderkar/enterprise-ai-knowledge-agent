@@ -1,0 +1,11 @@
+Customer Support Escalation SOP
+
+Support tickets must include severity, affected product area, customer impact, account tier, and current workaround status.
+
+Severity 1 incidents require an initial customer response within 30 minutes. The support lead must post an executive summary within one business day.
+
+Severity 2 incidents require an initial response within four business hours and daily updates until mitigation is confirmed.
+
+Open risks must be reviewed weekly by Support Operations, Product Management, and Engineering.
+
+If a customer-facing issue has no workaround, Product Management must decide whether to create a hotfix or publish a known-issue advisory.

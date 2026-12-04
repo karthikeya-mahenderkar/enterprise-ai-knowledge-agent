@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment secrets
+.env
+
+# Local data and generated storage
+data/raw_docs/*
+data/processed/*
+storage/chroma/*
+storage/sqlite/*
+logs/
+
+# Keep folder placeholders
+!data/raw_docs/.gitkeep
+!data/processed/.gitkeep
+!storage/chroma/.gitkeep
+!storage/sqlite/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
