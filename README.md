@@ -215,11 +215,7 @@ python scripts/gemini_sanity_check.py
 python -m app.main
 ```
 
-This starts Uvicorn on `http://127.0.0.1:8002` with auto-reload. Equivalent to:
-
-```bash
-uvicorn app.main:app --host 127.0.0.1 --port 8002 --reload
-```
+Run this from the project root. The backend starts on `http://127.0.0.1:8002` with auto-reload.
 
 ### Ingest demo documents
 
